@@ -1,4 +1,4 @@
-name: CI
+name: Actions Test 1
 
 on:
   push:
