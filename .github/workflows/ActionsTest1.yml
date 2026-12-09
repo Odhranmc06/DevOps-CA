@@ -16,3 +16,6 @@ jobs:
 
       - name: Run a simple command
         run: echo "Action complete"
+        
+      - name: Run basic command
+        run: echo "The name of your branch is ${{ github.ref }} and your repository is ${{ github.repository }}."
