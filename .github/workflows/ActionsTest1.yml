@@ -1,4 +1,5 @@
 name: Actions Test 1
+run-name: ${{ github.actor }} has run an action test
 
 on:
   push:
