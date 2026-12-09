@@ -1,5 +1,6 @@
 
 name: Java Security Testing
+run-name: ${{ github.actor }} has run a security test
 
 on:
   push:
