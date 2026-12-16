@@ -6,11 +6,11 @@ on:
   push:
     branches:
       - main
-      - L00182449-Student-patch-1
+      - Odhranmc06-Student-patch-1
   pull_request:
     branches:
       - main
-      - L00182449-Student-patch-1
+      - Odhranmc06-Student-patch-1
 
 jobs:
   MavenTest:
